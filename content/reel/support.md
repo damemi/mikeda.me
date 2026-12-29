@@ -27,7 +27,7 @@ Open *Waters* from the title screen and tap *Restore purchases*. You need to be 
 Purchases are handled by Apple. You can ask for a refund at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 **Will I lose my progress if I delete the app?**
-Yes. Progress is saved only on your device. Purchases can always be restored.
+No, as long as you use iCloud. Progress is saved on your device and in your own iCloud account, so it comes back when you install the app again or move to a new iPhone. If iCloud is off for Reel, progress is kept on the device only and deleting the app deletes it. Purchases can always be restored.
 
 ## Privacy
 

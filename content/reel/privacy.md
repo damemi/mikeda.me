@@ -3,7 +3,7 @@ title: "Reel: Privacy Policy"
 layout: "page"
 ---
 
-*Last updated 18 December 2026.*
+*Last updated 29 December 2026.*
 
 Reel is a fishing game for iPhone made by Mike Dame. This page says what the game does with your information. The short version: it doesn't collect any.
 
@@ -13,7 +13,11 @@ Nothing. Reel has no accounts, no ads, no analytics and no tracking. It does not
 
 ## What stays on your device
 
-Your scores, the fish you have caught, the waters you have unlocked and your sound, music and haptics settings are saved on your device so they are there the next time you play. They never leave it. Deleting the app deletes them.
+Your sound, music and haptics settings are saved on your device so they are there the next time you play. They never leave it. Deleting the app deletes them.
+
+## What is kept in your iCloud
+
+Your scores, the fish you have caught and the waters you have unlocked are saved on your device and, if you use iCloud, in your own iCloud account as well. That way they come back if you delete the app and install it again, or move to a new iPhone. That copy is yours: I cannot see or read it. To stop it, turn Reel off in *Settings › your name › iCloud*. Your progress is then kept on the device only.
 
 ## Purchases
 

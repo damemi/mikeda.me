@@ -14,8 +14,8 @@ If something isn't working, or you have a question or a suggestion, write to [yo
 **How do I play?**
 Hold anywhere on the screen and blue motes near your thumb join your swarm. Drag to sweep up more. Flick and let go to throw the swarm at the crystals, or let go while still to burst it in every direction. If any mote in your swarm touches a red one, the whole swarm is lost. There is a full guide under *How to play* on the title screen.
 
-**What are the three modes?**
-*Timed* gives you 75 seconds. *Survival* has no clock and ends when you have lost three swarms; there, destroying red motes scores and can win lives back. *Zen* has no red motes; a bar drains all the time, breaking crystals tops it up, and the run ends when it is empty.
+**What are the modes?**
+*Timed* gives you 75 seconds. *Survival* has no clock and ends when you have lost three swarms; there, destroying red motes scores and can win lives back.
 
 **I can't feel any vibration.**
 Check that haptics are on: open *Settings* from the title screen and look at the Haptics switch. Also check *Settings › Sounds & Haptics › System Haptics* on your iPhone. Haptics are turned off by iOS in Low Power Mode on some iPhones.
